@@ -162,3 +162,11 @@ input:focus, textarea:focus { border-color: var(--gold); }
     .flex-about { flex-direction: column; gap: 40px; }
     .stats-grid { grid-template-columns: 1fr; }
 }
+.hero-btns {
+    margin-top: 40px; /* Esto le da aire a los botones */
+}
+
+.hero-sub {
+    margin-bottom: 20px;
+    line-height: 1.8; /* Para que el texto pequeño no se amontone */
+}
